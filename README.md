@@ -1,0 +1,3 @@
+## 个人Rag初学习文档
+存放RAG学习文档。包含如何进行RAG文档进行切分包含语义切分、结构切分、代码块切分、markdown文件切分、excel文件切分。
+包含文件解析包含Unstructured库进行全文档切细以及LlamaIndex框架下的Llama模型的精确解析
